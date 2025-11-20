@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nhu Quynh Nhi | The Matcha Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              matcha: {
+                light: '#D6E8D3',
+                DEFAULT: '#88B04B',
+                dark: '#557C55',
+              },
+              cream: '#FFFDD0',
+              paper: '#FDF6E3',
+              punchy: '#FF4500',
+              ink: '#1A1A1A',
+            },
+            fontFamily: {
+              doodle: ['"Patrick Hand"', 'cursive'],
+              display: ['"Syne"', 'sans-serif'],
+              body: ['"DM Sans"', 'sans-serif'],
+            },
+            boxShadow: {
+              'hard': '4px 4px 0px 0px #1A1A1A',
+              'hard-sm': '2px 2px 0px 0px #1A1A1A',
+              'hard-lg': '8px 8px 0px 0px #1A1A1A',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #FDF6E3;
+        color: #1A1A1A;
+      }
+      /* Notebook paper effect */
+      .notebook-bg {
+        background-color: #FDF6E3;
+        background-image: 
+          linear-gradient(#E5E5E5 1px, transparent 1px);
+        background-size: 100% 2rem;
+      }
+      /* Hide scrollbar for cleaner look in some containers */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
